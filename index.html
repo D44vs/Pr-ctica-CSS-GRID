@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Document</title>
+</head>
+
+<body></body>
+<header>
+  <div class="big-container">
+    <div class="header">
+      <div class="logo">
+        <a href="#inicio">
+          <img src="Resource/Logo.png" alt="logoxd" width="100" />
+        </a>
+      </div>
+      <nav class="nav">
+        <ul id="nav-list">
+          <li><button class="list-item-nav" onclick="location.reload()">Inicio</button></li>
+          <li><button class="list-item-nav" onclick="location.href='#servicios'">Servicios</button></li>
+          <li><button class="list-item-nav" onclick="location.href='#nosotros'">Nosotros</button></li>
+          <li><button class="list-item-nav" onclick="location.href='#contacto'">Contacto</button></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container">
+      <aside class="filtros">
+          <h2>Filtros</h2>
+          <div class="filtro">
+            <label for="categoria">Categoría:</label>
+            <select id="categoria">
+              <option value="todos">Todos</option>
+              <option value="categoria1">Categoría 1</option>
+              <option value="categoria2">Categoría 2</option>
+            </select>
+          </div>
+          <div class="filtro">
+            <label for="precio">Rango de Precio:</label>
+            <input type="range" id="precio" min="0" max="1000" step="10" />
+          </div>
+          <button class="btn-filtro">Aplicar Filtros</button>
+      </aside>
+
+      <main class="productos-grid">
+        <div class="card_big">
+          <img src="Resource/SGA36.png" alt="Samsung Galaxy A36 5G" />
+          <h3>Samsung Galaxy A36 5G</h3>
+          <p>Smartphone 5G 256GB, pantalla AMOLED, cámara cuádruple y batería de larga duración.</p>
+          <span class="precio">$1.094.900</span>
+          <button class="btn-comprar">Comprar</button>
+        </div>
+        <div class="card">
+          <img src="Resource/RN14P.png" alt="Redmi Note 14 Pro 4G" />
+          <h3>Redmi Note 14 Pro 4G</h3>
+          <p>Celular 256GB 8GB RAM, cámara principal 200MP, buen rendimiento para multimedia y gaming.</p>
+          <span class="precio">$919.900</span>
+          <button class="btn-comprar">Comprar</button>
+        </div>
+        <div class="card">
+          <img src="Resource/ML.jpg" alt="Logitech MX Master 3S" />
+          <h3>Logitech MX Master 3S</h3>
+          <p>Mouse inalámbrico premium, sensor de alta precisión, hasta 70 días de batería y ergonomía avanzada.</p>
+          <span class="precio">$649.900</span>
+          <button class="btn-comprar">Comprar</button>
+        </div>
+        <div class="card">
+          <img src="Resource/BLUETOOTH.png" alt="JBL Tune 520BT" />
+          <h3>JBL Tune 520BT</h3>
+          <p>Audífonos supraaurales inalámbricos con sonido JBL Pure Bass y hasta 57 horas de batería.</p>
+          <span class="precio">$209.900</span>
+          <button class="btn-comprar">Comprar</button>
+        </div>
+        <div class="card">
+          <img src="Resource/RN14.png" alt="Redmi Note 14 4G" />
+          <h3>Redmi Note 14 4G</h3>
+          <p>Smartphone 4G 256GB, buena autonomía y pantalla grande para consumo de contenido.</p>
+          <span class="precio">$899.900</span>
+          <button class="btn-comprar">Comprar</button>
+        </div>
+        <div class="card">
+          <img src="Resource/pc.png" alt="Acer Nitro 5 AN515-58-54B6" />
+          <h3>Acer Nitro 5 AN515-58-54B6</h3>
+          <p>Portátil gamer con procesador Intel Core i5, 8GB RAM y tarjeta gráfica NVIDIA GeForce RTX 3050.</p>
+          <span class="precio">$2.199.900</span>
+          <button class="btn-comprar">Comprar</button>
+        </div>
+
+      </main>
+    </div>
+
+    <div class="footer">
+      <p>© 2025 WAOS. Todos los derechos reservados.</p>
+    </div>
+  </div>
+
+</header>
+
+</html>
